@@ -17,7 +17,7 @@ jobs:
       - ubicloud-standard-8
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
       - name: Nightly builds
         run: |
           mkdir artifacts
